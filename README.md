@@ -1,6 +1,16 @@
 # Grocery Stock Manager
 
-A small Python and Streamlit project for viewing daily grocery stock.
+A simple grocery stock management application built using Python and Streamlit.
+
+This project helps a small grocery shopkeeper keep track of daily product stock in one place. It reads product details from a CSV file, including opening stock, quantity sold, and remaining stock.
+
+The application displays all stock records in an easy-to-understand table. It also highlights products with 5 or fewer units remaining, so the shopkeeper can quickly identify items that may need restocking.
+
+It shows the total quantity of products sold and provides an option to download the stock records.
+
+The main aim of this project is to make daily stock checking easier and reduce the effort of manually checking every product.
+
+
 
 ## Shop details
 
