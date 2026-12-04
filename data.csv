@@ -1,0 +1,13 @@
+date,product,opening_stock,sold,closing_stock,notes
+2026-12-01,Biscuits,40,18,22,Sold well in the afternoon
+2026-12-01,Bread,25,16,9,Regular daily demand
+2026-12-01,Chips,35,14,21,Good evening sales too
+2026-12-01,Matchsticks,30,5,25,Slow-moving item
+2026-12-01,Kids snacks,28,17,11,Popular with children
+2026-12-01,Chocolate,32,12,20,Steady sales
+2026-12-02,Lollipops,45,20,25,More sales after school hours
+2026-12-02,Biscuits,22,15,7,Stock getting low
+2026-12-02,Bread,9,8,1,Needs attention
+2026-12-02,Chips,21,13,8,Fast-moving snack
+2026-12-03,Kids snacks,11,8,3,Restock soon
+2026-12-03,Wine,8,2,6,Occasional sale
