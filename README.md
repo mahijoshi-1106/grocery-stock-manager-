@@ -22,7 +22,7 @@ The main aim of this project is to make daily stock checking easier and reduce t
 
 ## Products in the sample table
 
-Biscuits, bread, chips, matchsticks, kids snacks, chocolate, lollipops and wine.
+Biscuits, bread, chips, matchsticks, kids snacks, chocolate, lollipops and coldrink.
 
 ## CSV fields
 
