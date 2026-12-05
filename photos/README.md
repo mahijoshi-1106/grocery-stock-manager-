@@ -1,1 +1,1 @@
-Photos supplied by the project author. Confirm permission before publishing identifiable people or shop details.\n
+Photos taken during fieldwork.
